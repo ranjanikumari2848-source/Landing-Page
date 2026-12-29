@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+
+}
+header{
+    background-color: #5c2c06;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+
+}
+.home{
+    background: #f5a623;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+
+    
+}
+.home h1{
+    font-size: 38px;
+    margin-bottom: 15px;
+
+}
+.home p{
+    font-size: 18px;
+
+}
+button{
+    background: #5c2c06;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 25px;
+    cursor: pointer;
+
+}
+.about{
+    text-align: center;
+    padding: 50px;
+    
+}
+ img{
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    display: block;                
+    
+
+}
+.food-image{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+
+}
+.food-images img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
